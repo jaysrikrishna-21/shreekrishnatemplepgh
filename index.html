@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sree Krishna Temple of Pittsburgh</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🕉 Sree Krishna Temple of Pittsburgh</div>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Community Services</a></li>
+            <li><a href="#volunteer">Volunteer</a></li>
+            <li><a href="#donate">Donate</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Sree Krishna Temple of Pittsburgh</h1>
+        <p>
+            A spiritual and cultural center dedicated to devotion, service,
+            education, and community outreach.
+        </p>
+        <a href="#donate" class="btn">Support Our Temple</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        Sree Krishna Temple of Pittsburgh serves the community through
+        worship services, cultural celebrations, spiritual education,
+        youth programs, and charitable activities.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>
+                Promote spiritual growth, preserve cultural heritage,
+                and serve humanity through compassion and devotion.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Community</h3>
+            <p>
+                Bringing families together through festivals,
+                education programs, and volunteer opportunities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Faith</h3>
+            <p>
+                Dedicated to the teachings of Lord Krishna and
+                the principles of dharma and selfless service.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="section light">
+    <h2>Community Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Spiritual Programs</h3>
+            <p>
+                Daily prayers, Bhagavad Gita classes, bhajans,
+                meditation, and special celebrations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Senior Support</h3>
+            <p>
+                Social gatherings, transportation assistance referrals,
+                wellness programs, and companionship activities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Youth Programs</h3>
+            <p>
+                Cultural education, leadership activities,
+                volunteer service, and mentoring opportunities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Community Outreach</h3>
+            <p>
+                Food drives, charity events, disaster relief support,
+                and community service initiatives.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="volunteer" class="section">
+    <h2>Volunteer Application</h2>
+
+    <form id="volunteerForm">
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+        <select required>
+            <option value="">Area of Interest</option>
+            <option>Temple Activities</option>
+            <option>Food Distribution</option>
+            <option>Festivals</option>
+            <option>Youth Programs</option>
+            <option>Fundraising</option>
+        </select>
+
+        <textarea placeholder="Tell us about your interests"
+        rows="5"></textarea>
+
+        <button type="submit" class="btn">
+            Submit Application
+        </button>
+    </form>
+
+    <p id="message"></p>
+</section>
+
+<section id="donate" class="section donation">
+    <h2>Support the Temple</h2>
+
+    <p>
+        Your donations help maintain the temple, support educational
+        programs, community outreach, and cultural events.
+    </p>
+
+    <div class="donation-box">
+        <h3>Ways to Give</h3>
+
+        <ul>
+            <li>Temple Maintenance Fund</li>
+            <li>Festival Sponsorship</li>
+            <li>Annadanam (Food Service)</li>
+            <li>Youth Education Programs</li>
+            <li>Community Outreach</li>
+        </ul>
+
+        <a href="#" class="btn">
+            Donate Online
+        </a>
+    </div>
+</section>
+
+<section id="contact" class="section light">
+    <h2>Contact Us</h2>
+
+    <div class="contact-grid">
+
+        <div>
+            <h3>Temple Address</h3>
+            <p>
+                Sree Krishna Temple of Pittsburgh<br>
+                Pittsburgh, Pennsylvania
+            </p>
+        </div>
+
+        <div>
+            <h3>Email</h3>
+            <p>
+                info@sreekrishnatemple.org
+            </p>
+        </div>
+
+        <div>
+            <h3>Phone</h3>
+            <p>
+                (412) 555-1234
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>
+        © 2026 Sree Krishna Temple of Pittsburgh.
+        All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+});
+
+document
+.getElementById('volunteerForm')
+.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    document.getElementById('message').innerHTML =
+    "Thank you for your interest in volunteering! We will contact you soon.";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
