@@ -33,8 +33,15 @@ padding:15px 5%;
 }
 
 .logo img{
-    height:55px;
+    height:60px;
     width:auto;
+}
+
+.hero-logo{
+    width:220px;
+    max-width:70%;
+    margin-bottom:25px;
+    filter:drop-shadow(0 4px 12px rgba(0,0,0,.35));
 }
 
 .nav-links{
